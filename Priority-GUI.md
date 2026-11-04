@@ -10,4 +10,4 @@ Heading placed here in case we need it for Lab 4.
 Heading placed here in case we need it for Lab 4.
 
 # Navigation
-[Return to Homepage](../) &nbsp; &nbsp; &nbsp; [Return to Table of Contents](../processes/priority.html) &nbsp; &nbsp; &nbsp; [[<- Previous Page]](../processes/priority.html) &nbsp; &nbsp; &nbsp; [[-> Next Page]](../tasks/view-priority.html)
+[Return to Homepage](../) &nbsp; &nbsp; &nbsp; [Return to Table of Contents](priority) &nbsp; &nbsp; &nbsp; [[<- Previous Page]](priority) &nbsp; &nbsp; &nbsp; [[-> Next Page]](view-priority)
