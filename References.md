@@ -1,4 +1,4 @@
-**Authors:** Matthew Allen, Aaron Brackett, Maggie Bragg, Jeffrey Bucher, Autumn Carey, Evelyn Faye, Miguel Looney, & Lydia Nebuchadnezzar
+**Authors:** Matthew Allen, Aaron Brackett, Maggie Bragg, Jeffrey Bucher, Autumn Carey, Evelyn Faye, Miguel Looney, Lydia Nebuchadnezzar
 
 # References
 - ADHD Philadelphia. (2026, May 30). Why Adults With ADHD Struggle to Stay Consistent With Routines. ADHD Philadelphia. https://www.adhdphiladelphia.com/blog/why-adults-with-adhd-struggle-to-stay-consistent-with-routines
