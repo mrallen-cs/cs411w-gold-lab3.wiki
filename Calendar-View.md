@@ -5,12 +5,12 @@
 1. [What is a Calendar View?](#what-is-a-calendar-view)
 
 ## Interface Pages
-2. [What Monthly Calendar View Looks Like](../interfaces/monthly-view)
-3. [What Daily Calendar View Looks Like](../interfaces/daily-view)
+2. [What Monthly Calendar View Looks Like](monthly-view)
+3. [What Daily Calendar View Looks Like](daily-view)
 
 ## Task Pages
-4. [How to Change Months and Years in Calendar View](../tasks/changing-months-and-years)
-5. [How to Select a Date in Calendar View](../tasks/select-date)
+4. [How to Change Months and Years in Calendar View](changing-months-and-years)
+5. [How to Select a Date in Calendar View](select-date)
 
 # What is a Calendar View?
 From what I understood, processes serve as the high-level explanation of our System Features from Lab 2. Interfaces serve as UI/"figure" references, while tasks are the individual functionalities ("e.g., how to log in, how to add a contact, how to not download more RAM")
