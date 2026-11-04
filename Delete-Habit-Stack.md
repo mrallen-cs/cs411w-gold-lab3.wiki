@@ -1,0 +1,13 @@
+**Authors:** Matthew Allen, Aaron Brackett, Maggie Bragg, Jeffrey Bucher, Autumn Carey, Evelyn Faye, Miguel Looney, Lydia Nebuchadnezzar
+
+# Deleting Habit Stacks
+The text below is from Lab 2 Section 3 as a placeholder. For Lab 4, we must express these details in a more "User Manual"-like wording.
+
+3.1.6.3.5. Habit Stack Deletion (O: Allen)
+The system shall allow the Scheduler to remove one of their saved Habit Stacks.
+
+# Screenshots
+May not be necessary, but listed here in case we need it.
+
+# Navigation
+[Return to Repo](../) &nbsp; &nbsp; &nbsp; [Return to Table of Contents](habit.html) &nbsp; &nbsp; &nbsp; [[<- Previous Page]](delete-task-from-habit-stack) &nbsp; &nbsp; &nbsp;
