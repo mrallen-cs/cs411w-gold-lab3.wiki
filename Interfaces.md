@@ -24,4 +24,4 @@ It may or may not stay for Lab 4.
 # Habit Stacking Interface
 1. [Habit Stacking](habit-gui.md)
 
-[Return to Homepage](../)
+[Return to Repo](../)
