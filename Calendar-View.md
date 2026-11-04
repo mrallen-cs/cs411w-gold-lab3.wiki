@@ -22,4 +22,4 @@ For Lab 4, I think this should contain:
 The Table of Contents' format may change for Lab 4, but this is just to get the main pages set up.
 
 # Navigation
-[Return to Homepage](../) &nbsp; &nbsp; &nbsp; [Return to List of Processes](index) &nbsp; &nbsp; &nbsp; [[<- Previous Process Page]](index) &nbsp; &nbsp; &nbsp; [[-> Next Process Page]](task-management) <br><br> [[-> Next Calendar View Page]](../interfaces/monthly-view)
+[Return to Homepage](wiki) &nbsp; &nbsp; &nbsp; [Return to List of Processes](processes) &nbsp; &nbsp; &nbsp; [[<- Previous Process Page]](processes) &nbsp; &nbsp; &nbsp; [[-> Next Process Page]](task-management) <br><br> [[-> Next Calendar View Page]](../interfaces/monthly-view)
