@@ -35,4 +35,4 @@ It may or may not stay for Lab 4.
 5. [How to Remove Tasks within Existing Habit Stack](delete-task-from-habit-stack.md)
 6. [How to Delete an Entire Habit Stack](delete-habit-stack.md)
 
-[Return to Homepage](../)
+[Return to Repo](../)
