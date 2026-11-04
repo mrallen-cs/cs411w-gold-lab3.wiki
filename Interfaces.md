@@ -6,22 +6,22 @@ It may or may not stay for Lab 4.
 # List of Interfaces
 
 # Calendar View Interfaces
-1. [Monthly Calendar View](monthly-view.md)
-2. [Daily Calendar View](daily-view.md)
+1. [Monthly Calendar View](monthly-view)
+2. [Daily Calendar View](daily-view)
 
 # Task Management Interfaces
-1. [Task Management](task-management-gui.md)
+1. [Task Management](task-management-gui)
 
 # Task Priority Level Interface
-1. [Task Priority Level](priority-gui.md)
+1. [Task Priority Level](priority-gui)
 
 # Daily Mood Check-In Interface
-1. [Daily Mood Check-In](mood-gui.md)
+1. [Daily Mood Check-In](mood-gui)
 
 # Adaptive Scheduling Interface
-1. [Adaptive Scheduling](adaptive-gui.md)
+1. [Adaptive Scheduling](adaptive-gui)
 
 # Habit Stacking Interface
-1. [Habit Stacking](habit-gui.md)
+1. [Habit Stacking](habit-gui)
 
 [Return to Repo](../)
