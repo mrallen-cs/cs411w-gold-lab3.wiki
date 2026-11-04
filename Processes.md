@@ -1,6 +1,6 @@
 **Authors:** Matthew Allen, Aaron Brackett, Maggie Bragg, Jeffrey Bucher, Autumn Carey, Evelyn Faye, Miguel Looney, Lydia Nebuchadnezzar
 # List of Processes
-1. [How to Use Gold Star's Calendar View](mrallen-cs/cs411w-gold-lab3/wiki/Processes/calendar-view)
+1. [How to Use Gold Star's Calendar View](/mrallen-cs/cs411w-gold-lab3/wiki/Processes/calendar-view)
 2. [How to Add, Edit, or Delete Calendar Tasks](./task-management)
 3. [How to Set a Task's Priority Level](./priority)
 4. [How to Use Gold Star's Daily Mood Check-In](./daily-mood)
