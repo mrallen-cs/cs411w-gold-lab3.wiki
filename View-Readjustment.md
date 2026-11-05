@@ -20,4 +20,4 @@ productivity level.
 May not be necessary, but listed here in case we need it.
 
 # Navigation
-[Return to Repo](../) &nbsp; &nbsp; &nbsp; [Return to Table of Contents](adaptive) &nbsp; &nbsp; &nbsp; [[<- Previous Page]](reschedule-tasks)
+[Return to Homepage](https://github.com/mrallen-cs/cs411w-gold-lab3/wiki) &nbsp; &nbsp; &nbsp; [Return to Table of Contents](adaptive) &nbsp; &nbsp; &nbsp; [[<- Previous Page]](reschedule-tasks)
