@@ -10,11 +10,11 @@ Gold Star is a web-based habit-building and time management platform to help use
 
 
 ## Table of Contents
-1. [References](references/)
-2. [Glossary & Definitions](glossary/)
-3. [Gold Star Processes](processes/)
-4. [Gold Star Interfaces](interfaces/)
-5. [Gold Star Tasks](tasks/)
+1. [References](references)
+2. [Glossary & Definitions](glossary)
+3. [Gold Star Processes](processes)
+4. [Gold Star Interfaces](interfaces)
+5. [Gold Star Tasks](tasks)
 6. [Gold Star Website](https://mbrag003.github.io/CS410-411W-Gold/)
 7. [ODU Website](https://www.odu.edu)
 8. [ODU Computer Science Department Website](https://www.odu.edu)
