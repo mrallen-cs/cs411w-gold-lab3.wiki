@@ -33,4 +33,4 @@ The system shall validate each inputted task property for the following criteria
 May not be necessary, but listed here in case we need it.
 
 # Navigation
-[Return to Repo](../) &nbsp; &nbsp; &nbsp; [Return to Table of Contents](priority) &nbsp; &nbsp; &nbsp;[[<- Previous Page]](priority-gui) &nbsp; &nbsp; &nbsp; [[-> Next Page]](edit-priority)
+[Return to Homepage](https://github.com/mrallen-cs/cs411w-gold-lab3/wiki) &nbsp; &nbsp; &nbsp; [Return to Table of Contents](priority) &nbsp; &nbsp; &nbsp;[[<- Previous Page]](priority-gui) &nbsp; &nbsp; &nbsp; [[-> Next Page]](edit-priority)
