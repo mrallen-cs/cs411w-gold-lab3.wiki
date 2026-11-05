@@ -1,5 +1,7 @@
 **Authors:** Matthew Allen, Aaron Brackett, Maggie Bragg, Jeffrey Bucher, Autumn Carey, Evelyn Faye, Miguel Looney, Lydia Nebuchadnezzar
 
+This Wiki is based on the Github Pages repo for this exact same Lab 3 assignment. Originally this was intended to be a Github Pages submission, but we just found out about the Github Wiki feature.
+
 # Gold Star
 
 ## Introduction
