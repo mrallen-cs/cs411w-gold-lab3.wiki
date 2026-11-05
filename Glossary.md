@@ -36,4 +36,4 @@
 - Task Management: The process of creating a new task, or modifying an existing task.
 - Visual Studio Code (VSCode): A development environment used for software engineering and web development.
 
-[Return to Repo](../)
+[Return to Homepage](https://github.com/mrallen-cs/cs411w-gold-lab3/wiki)
