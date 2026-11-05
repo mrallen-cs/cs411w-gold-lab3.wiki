@@ -18,4 +18,4 @@ The application shall display the succeeding year's January's Monthly Calendar V
 May not be necessary, but listed here in case we need it.
 
 # Navigation
-[Return to Repo](../) &nbsp; &nbsp; &nbsp; [Return to Table of Contents](calendar-view) &nbsp; &nbsp; &nbsp; [[<- Previous Page]](daily-view) &nbsp; &nbsp; &nbsp; [[-> Next Page]](select-date)
+[Return to Homepage](https://github.com/mrallen-cs/cs411w-gold-lab3/wiki) &nbsp; &nbsp; &nbsp; [Return to Table of Contents](calendar-view) &nbsp; &nbsp; &nbsp; [[<- Previous Page]](daily-view) &nbsp; &nbsp; &nbsp; [[-> Next Page]](select-date)
