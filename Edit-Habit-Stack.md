@@ -10,4 +10,4 @@ The system shall allow the Scheduler to change the task sequence within an exist
 May not be necessary, but listed here in case we need it.
 
 # Navigation
-[Return to Repo](../) &nbsp; &nbsp; &nbsp; [Return to Table of Contents](habit) &nbsp; &nbsp; &nbsp; [[<- Previous Page]](view-habit-stack) &nbsp; &nbsp; &nbsp; [[-> Next Page]](delete-task-from-habit-stack)
+[Return to Homepage](https://github.com/mrallen-cs/cs411w-gold-lab3/wiki) &nbsp; &nbsp; &nbsp; [Return to Table of Contents](habit) &nbsp; &nbsp; &nbsp; [[<- Previous Page]](view-habit-stack) &nbsp; &nbsp; &nbsp; [[-> Next Page]](delete-task-from-habit-stack)
