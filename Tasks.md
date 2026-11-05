@@ -35,4 +35,4 @@ It may or may not stay for Lab 4.
 5. [How to Remove Tasks within Existing Habit Stack](delete-task-from-habit-stack)
 6. [How to Delete an Entire Habit Stack](delete-habit-stack)
 
-[Return to Repo](../)
+[Return to Homepage](https://github.com/mrallen-cs/cs411w-gold-lab3/wiki)
