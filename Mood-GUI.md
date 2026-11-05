@@ -10,4 +10,4 @@ Heading placed here in case we need it for Lab 4.
 Heading placed here in case we need it for Lab 4.
 
 # Navigation
-[Return to Repo](../) &nbsp; &nbsp; &nbsp; [Return to Table of Contents](daily-mood) &nbsp; &nbsp; &nbsp; [[<- Previous Page]](daily-mood) &nbsp; &nbsp; &nbsp; [[-> Next Page]](select-mood)
+[Return to Homepage](https://github.com/mrallen-cs/cs411w-gold-lab3/wiki) &nbsp; &nbsp; &nbsp; [Return to Table of Contents](daily-mood) &nbsp; &nbsp; &nbsp; [[<- Previous Page]](daily-mood) &nbsp; &nbsp; &nbsp; [[-> Next Page]](select-mood)
