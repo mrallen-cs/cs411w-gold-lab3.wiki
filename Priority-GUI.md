@@ -10,4 +10,4 @@ Heading placed here in case we need it for Lab 4.
 Heading placed here in case we need it for Lab 4.
 
 # Navigation
-[Return to Homepage](../) &nbsp; &nbsp; &nbsp; [Return to Table of Contents](priority) &nbsp; &nbsp; &nbsp; [[<- Previous Page]](priority) &nbsp; &nbsp; &nbsp; [[-> Next Page]](view-priority)
+[Return to Homepage](https://github.com/mrallen-cs/cs411w-gold-lab3/wiki) &nbsp; &nbsp; &nbsp; [Return to Table of Contents](priority) &nbsp; &nbsp; &nbsp; [[<- Previous Page]](priority) &nbsp; &nbsp; &nbsp; [[-> Next Page]](view-priority)
