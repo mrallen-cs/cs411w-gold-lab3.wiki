@@ -7,4 +7,4 @@
 5. [How to Use Gold Star's Adaptive Scheduling](adaptive)
 6. [How to Use Gold Star's Habit Stacking](habit)
 
-[Return to Repo](../) &nbsp; &nbsp; &nbsp; [[-> Next Process Page]](calendar-view)
+[Return to Homepage](https://github.com/mrallen-cs/cs411w-gold-lab3/wiki) &nbsp; &nbsp; &nbsp; [[-> Next Process Page]](calendar-view)
