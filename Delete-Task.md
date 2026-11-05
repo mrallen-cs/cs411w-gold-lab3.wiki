@@ -13,4 +13,4 @@ The system shall ensure a specified task is removed from the following after the
 May not be necessary, but listed here in case we need it.
 
 # Navigation
-[Return to Repo](../) &nbsp; &nbsp; &nbsp; [Return to Table of Contents](task-management) &nbsp; &nbsp; &nbsp; [[<- Previous Page]](edit-task)
+[Return to Homepage](https://github.com/mrallen-cs/cs411w-gold-lab3/wiki) &nbsp; &nbsp; &nbsp; [Return to Table of Contents](task-management) &nbsp; &nbsp; &nbsp; [[<- Previous Page]](edit-task)
