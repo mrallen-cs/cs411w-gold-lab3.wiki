@@ -15,4 +15,4 @@ The system shall store any changes made to the Habit Stack's sequence of tasks.
 May not be necessary, but listed here in case we need it.
 
 # Navigation
-[Return to Repo](../) &nbsp; &nbsp; &nbsp; [Return to Table of Contents](habit) &nbsp; &nbsp; &nbsp; [[<- Previous Page]](create-habit-stack) &nbsp; &nbsp; &nbsp; [[-> Next Page]](view-habit-stack)
+[Return to Homepage](https://github.com/mrallen-cs/cs411w-gold-lab3/wiki) &nbsp; &nbsp; &nbsp; [Return to Table of Contents](habit) &nbsp; &nbsp; &nbsp; [[<- Previous Page]](create-habit-stack) &nbsp; &nbsp; &nbsp; [[-> Next Page]](view-habit-stack)
