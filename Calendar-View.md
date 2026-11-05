@@ -22,4 +22,4 @@ For Lab 4, I think this should contain:
 The Table of Contents' format may change for Lab 4, but this is just to get the main pages set up.
 
 # Navigation
-[Return to Repo](..) &nbsp; &nbsp; &nbsp; [Return to List of Processes](processes) &nbsp; &nbsp; &nbsp; [[<- Previous Process Page]](processes) &nbsp; &nbsp; &nbsp; [[-> Next Process Page]](task-management) <br><br> [[-> Next Calendar View Page]](monthly-view)
+[Return to Homepage](https://github.com/mrallen-cs/cs411w-gold-lab3/wiki) &nbsp; &nbsp; &nbsp; [Return to List of Processes](processes) &nbsp; &nbsp; &nbsp; [[<- Previous Process Page]](processes) &nbsp; &nbsp; &nbsp; [[-> Next Process Page]](task-management) <br><br> [[-> Next Calendar View Page]](monthly-view)
