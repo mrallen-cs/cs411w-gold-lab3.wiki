@@ -24,4 +24,4 @@ It may or may not stay for Lab 4.
 # Habit Stacking Interface
 1. [Habit Stacking](habit-gui)
 
-[Return to Repo](../)
+[Return to Homepage](https://github.com/mrallen-cs/cs411w-gold-lab3/wiki)
