@@ -12,4 +12,4 @@
 - Staley, B.S., Robinson, L.R., Claussen, A.H., Katz, S.M., Danielson, M.L., Summers, A.D., Farr, S.L., Blumberg, S.J., & Tinker, S.C. (2024). Attention-Deficit/Hyperactivity Disorder Diagnosis, Treatment, and Telehealth Use in Adults — National Center for Health Statistics Rapid Surveys System, United States, October–November 2023. U.S. Centers for Disease Control and Prevention Morbidity and Mortality Weekly Report, 70(40), 890-895. https://www.cdc.gov/mmwr/volumes/73/wr/pdfs/mm7340a1-H.pdf
 - Team Gold. (2026, August 31). Gold Star: ADHD Routine Improvement Application. Gold Star. https://mbrag003.github.io/CS410-411W-Gold/.
 
-[Return to Repo](../)
+[Return to Homepage](https://github.com/mrallen-cs/cs411w-gold-lab3/wiki)
