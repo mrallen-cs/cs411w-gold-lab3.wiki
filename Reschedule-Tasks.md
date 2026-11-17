@@ -28,7 +28,7 @@ The system shall adjust the proposed daily task schedule based on the Scheduler'
 productivity level.
 
 # Screenshots
-<img width="3249" height="1384" alt="AdobeExpressPhotos_d1decd3b6a8147ebbda42612c1f8da08_Edited" src="https://github.com/user-attachments/assets/b7bb6e53-52bc-4c09-af49-91608c8cf8db" />
+<img width="1625" height="629" alt="AdobeExpressPhotos_d1decd3b6a8147ebbda42612c1f8da08_Edited" src="https://github.com/user-attachments/assets/b7bb6e53-52bc-4c09-af49-91608c8cf8db" />
 
 # Navigation
 [Return to Homepage](https://github.com/mrallen-cs/cs411w-gold-lab3/wiki) &nbsp; &nbsp; &nbsp; [Return to Table of Contents](adaptive) &nbsp; &nbsp; &nbsp; [[<- Previous Page]](submit-productivity) &nbsp; &nbsp; &nbsp; [[-> Next Page]](view-readjustment)
