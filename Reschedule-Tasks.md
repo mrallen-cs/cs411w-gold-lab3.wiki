@@ -29,7 +29,8 @@ productivity level.
 
 # Screenshots
 <img width="1137" height="484" alt="rollover_system_resized" src="https://github.com/user-attachments/assets/1e9e553c-1719-4b01-a989-45eb79a0d05c" />
-
+<br>
+**Figure 1. Rollover Scheduling Interface**
 
 
 # Navigation
