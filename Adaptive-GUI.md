@@ -3,6 +3,9 @@
 # Interface Screenshots
 Work in Progress. We need interface screenshots for Lab 4.
 
+# Rollover Scheduling Interface Screenshots
+Same idea. Easier than making a new page and editing Navigation manually on several pages.
+
 # Diagrams
 Heading placed here in case we need it for Lab 4.
 
