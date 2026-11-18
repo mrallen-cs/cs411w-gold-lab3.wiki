@@ -5,12 +5,11 @@
 
 <img width="827" height="671" alt="Screenshot 2026-11-18 at 1 04 44 PM" src="https://github.com/user-attachments/assets/39a15d12-5489-417d-bd27-77f8ee1b40fd" />
 
-<img width="497" height="301" alt="Screenshot 2026-11-18 at 1 04 52 PM" src="https://github.com/user-attachments/assets/5d1a5107-58c5-4e72-9cc0-199b556c7890" />
+With Adaptive Scheduling, the user will be able to move any Negotiable Tasks to another date of their choosing. If they dem it appropriate, they have the ability to delete the task completely. 
+<img width="600" height="400" alt="Untitled design" src="https://github.com/user-attachments/assets/dbc38eb6-00fc-4383-9a02-5f734aadb23c" />
 
-<img width="493" height="286" alt="Screenshot 2026-11-18 at 1 05 02 PM" src="https://github.com/user-attachments/assets/94eb0ea6-b2d7-42dd-aa21-81c5e555b050" />
 
-<img width="497" height="230" alt="Screenshot 2026-11-18 at 1 05 08 PM" src="https://github.com/user-attachments/assets/ed531df6-0507-44d2-9fc8-628d375e01d8" />
-
+Showing tasks at the bottom of the screen that were moved to another date. 
 <img width="779" height="188" alt="Screenshot 2026-11-18 at 1 05 19 PM" src="https://github.com/user-attachments/assets/199c8d06-44c7-406b-b5eb-a9d7703ef1b5" />
 
 # Rollover Scheduling Interface Screenshots
