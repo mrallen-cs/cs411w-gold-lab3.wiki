@@ -2,14 +2,17 @@
 
 # Interface Screenshots
 **Feature Status: Not Yet Implemented**
+
 Screenshots will be added if the Habit Stacking feature becomes available. 
 
 # Diagrams
 **Feature Status: Not Yet Implemented**
+
 Diagrams will be added if the Habit Stacking feature becomes available. 
 
 # Explanations
 **Feature Status: Not Yet Implemented**
+
 Explanations will be added if the Habit Stacking feature becomes available. 
 
 # Navigation
