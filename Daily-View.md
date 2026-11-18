@@ -1,9 +1,9 @@
 **Authors:** Matthew Allen, Aaron Brackett, Maggie Bragg, Jeffrey Bucher, Autumn Carey, Evelyn Faye, Miguel Looney, Lydia Nebuchadnezzar
 
 # Interface Screenshots
-<img width="766" height="397" alt="image" src="https://github.com/user-attachments/assets/289bf778-38a1-448c-add0-db3a7a3d141e" />
+<img width="766" height="397" alt="image" src="https://github.com/user-attachments/assets/371298d0-265a-4a42-8a1c-f4b08e2649cc" />
 
-*Figure 4: Selecting a Date*
+*Figure 4: Selecting a Date - Partial View*
 
 # Explanations
 Figure 4 shows what happens if you select on a date. 
