@@ -14,11 +14,11 @@
 6. [How to View Gold Star's Schedule Readjustment](view-readjustment)
 
 # What is Adaptive Scheduling?
-From what I understood, processes serve as the high-level explanation of our System Features from Lab 2. Interfaces serve as UI/"figure" references, while tasks are the individual functionalities ("e.g., how to log in, how to add a contact, how to not download more RAM")
 
-For Lab 4, I think this should contain:
-- A basic introduction to the Process: what is it, why is it necessary for the reader, etc. The reader should be a user (i.e., "Scheduler"), not a developer.
-- Any terminology we will need to introduce to the reader. This might include feature names or phrases like "Rigid Scheduling", hopefully nothing techy.
+Adaptive scheduling is a dynamic method of managing timelines, resources, or tasks that continuously adjusts to real-time changes, unexpected disruptions, and new data rather than following a rigid, fixed plan.
+
+It is necessary because no one has a day that always goes as planned. Things come up and the user needs the ability to change or update their schedule. With adaptive scheduling, the user is able to move a task to another date, or even delete it entirely if they need to. This helps give them control over their tasks and lowers the issue of feeling overwhelmed or have anxiety for not being able to complete all their tasks. 
+
 
 The Table of Contents' format may change for Lab 4, but this is just to get the main pages set up.
 
