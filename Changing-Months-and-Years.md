@@ -1,9 +1,10 @@
 **Authors:** Matthew Allen, Aaron Brackett, Maggie Bragg, Jeffrey Bucher, Autumn Carey, Evelyn Faye, Miguel Looney, Lydia Nebuchadnezzar
 
+# Disclaimer
+All buttons circled in orange are only circled in this page for the sake of navigation. They will **not** appear circled like this in the real program.
+
 # The "Previous Month" Option
 To visit a past month, select the button located near the top left corner of the calendar. (See [Figure 1](#screenshots) where this button is located.)
-
-**Note:** This button is circled in orange for the sake of navigation, but will **not** appear circled in the real program.
 
 When you click this button, it will take you exactly 1 month before the month that is displayed in your Calendar View. 
 
@@ -13,8 +14,6 @@ When going to a past month, we can keep going to see previous years like in [Fig
 
 # The "Next Month" Option
 To visit a future month, select the button located near the top right corner of the calendar. (See [Figure 4](#screenshots) where this button is located.)
-
-**Note:** This button is circled in orange for the sake of navigation, but will **not** appear circled in the real program.
 
 When you click this button, it will take you exactly 1 month after the month that is displayed in your Calendar View. 
 
