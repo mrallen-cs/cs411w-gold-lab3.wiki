@@ -12,9 +12,13 @@
 4. [How to Edit a Daily Mood](edit-mood)
 
 # What is the Daily Mood Check-In?
-The Daily Mood Check-In is asked at the beginning of everyday. Which the user has the options between 1 & 5, 1 being a very low mood / productivity level & 5 being the highest. Depending on which level the user picks determines the number of negotiable tasks they are safely allowed to do each day. Once the user selects their productivity level for the day, they click 'View Today's Schedule' and it takes them to the calendar view and they can then add all the tasks they may have that day. 
+At the start of each day, you will be asked how you are feeling through our Daily Mood Check-In.
 
-Below is an example of what the Daily Mood Check-In looks like.
+As of November 18th 2026, we have a simple scale from 1 to 5, but this may change in the future.
+
+1 is a very low mood and productivity level, while 5 is the highest. The level you choose determines how many negotiable tasks you are safely allowed to do for that day.
+
+After selecting your Daily Mood, click "View Today's Schedule" to visit the Calendar View page. Here, you can add every task you may have for that day.
 
 <img width="535" height="535" alt="download" src="https://github.com/user-attachments/assets/72334e65-213c-4596-852f-03f34b6031e5" />
 
