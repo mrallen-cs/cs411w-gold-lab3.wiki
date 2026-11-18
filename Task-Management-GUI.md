@@ -23,9 +23,6 @@ Gold Star's Task Management interface allows you to create, view, and delete tas
 
 **Figure 4**: When deleting a task, Gold Star displays a confirmation message. Select OK to permanently delete the task or Cancel to keep it.
 
-# Diagrams
-The screenshots above illustrate the main Task Management interface. No additional diagrams are necessary for understanding these controls.
-
 # Explanations
 
 ## Calendar View
