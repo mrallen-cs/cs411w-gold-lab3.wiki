@@ -13,9 +13,6 @@
 
 Figure 3: Monthly View for January 2027
 
-<img width="766" height="397" alt="image" src="https://github.com/user-attachments/assets/289bf778-38a1-448c-add0-db3a7a3d141e" />
-
-Figure 4: Selecting a Date
 
 # Explanations
 This is the Monthly View. It allows you to view an entire month's calendar as shown in Figure 1.
@@ -25,8 +22,6 @@ In Figure 2, you can go back to a previous month using the button on the top lef
 In Figure 3, you can go forward into a future month using the button on the top right side of the calendar. 
 
 If you keep going after December using the top right button, or before December with the top left button, you can even see calendars for other years!
-
-In Figure 4, if you select on a date this is what our Calendar View looks like so far. This example uses November 17th, 2026.
 
 **Note:** All buttons circled in orange will **not** appear circled in the real program. This is just to convey our directions better.
 
