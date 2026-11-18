@@ -5,19 +5,23 @@ Gold Star's Task Management interface allows you to create, view, and delete tas
 
 ## Figure 1: Calendar View
 <img width="1318" height="608" alt="chrome_vA66Uffr82" src="https://github.com/user-attachments/assets/15ff6675-7563-4098-8a4e-7afbb6ef9ed1" />
+
 **Figure 1**: Gold Star's monthly Calendar View displays the current month and its dates. Select a date to view its scheduled tasks or create a new task.
 
 ## Figure 2: New Task Configuration
 <img width="591" height="582" alt="chrome_uD8qQGOtLN" src="https://github.com/user-attachments/assets/777cd984-10ab-4939-8248-32b187234ba0" />
+
 **Figure 2**: The New Task Configuration section allows you to enter a task name, select a date, specify start and end times, assign a priority level, and choose whether the task is non-negotiable.
 
 ## Figure 3: Scheduled Task
 <img width="688" height="446" alt="chrome_gQeBaDXB4m" src="https://github.com/user-attachments/assets/7c271b2b-8369-4b8f-acdd-2b6084b6be0c" />
+
 **Figure 3**: After a task is created, it appears under the selected date. Each task displays its name, priority, scheduled date and time, completion checkbox, and Delete Task button.
 
 ## Figure 4: Delete Task Confirmation
 <img width="791" height="466" alt="chrome_j5j2ty6Svm" src="https://github.com/user-attachments/assets/c5b63d1e-d3a6-4d8e-bb20-c34a623a122a" />
-**Figure 4:** When deleting a task, Gold Star displays a confirmation message. Select OK to permanently delete the task or Cancel to keep it.
+
+**Figure 4**: When deleting a task, Gold Star displays a confirmation message. Select OK to permanently delete the task or Cancel to keep it.
 
 # Diagrams
 The screenshots above illustrate the main Task Management interface. No additional diagrams are necessary for understanding these controls.
