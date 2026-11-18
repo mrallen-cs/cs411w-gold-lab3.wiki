@@ -8,7 +8,7 @@ The ability to directly edit an existing Calendar Task is not currently availabl
 
 If you need to change a task's information, you can delete the existing task and create a new one with the updated details.
 
-For step-by-step instructions, refer to the **Add Task** and **Delete Task** pages.
+For step-by-step instructions, refer to the [Add Task](add-task) and [Delete Task](delete-task) pages.
 
 # Screenshots
 
