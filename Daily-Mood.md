@@ -12,7 +12,10 @@
 4. [How to Edit a Daily Mood](edit-mood)
 
 # What is the Daily Mood Check-In?
-From what I understood, processes serve as the high-level explanation of our System Features from Lab 2. Interfaces serve as UI/"figure" references, while tasks are the individual functionalities ("e.g., how to log in, how to add a contact, how to not download more RAM")
+The Daily Mood Check-In is asked at the beginning of everyday. Which the user has the options between 1 & 5, 1 being a very low mood / productivity level & 5 being the highest. Depending on which level the user picks determines the number of negotiable tasks they are safely allowed to do each day. 
+
+<img width="535" height="516" alt="Screenshot 2026-11-18 at 12 55 21 PM" src="https://github.com/user-attachments/assets/9e258aee-4d54-4b10-9527-25975d6333d7" />
+
 
 For Lab 4, I think this should contain:
 - A basic introduction to the Process: what is it, why is it necessary for the reader, etc. The reader should be a user (i.e., "Scheduler"), not a developer.
