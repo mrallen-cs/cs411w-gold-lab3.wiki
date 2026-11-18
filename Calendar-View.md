@@ -13,13 +13,20 @@
 5. [How to Select a Date in Calendar View](select-date)
 
 # What is a Calendar View?
-From what I understood, processes serve as the high-level explanation of our System Features from Lab 2. Interfaces serve as UI/"figure" references, while tasks are the individual functionalities ("e.g., how to log in, how to add a contact, how to not download more RAM")
+Calendar View is more than just a calendar. It is our central hub page where you can do all sorts of changes:
+- View your schedule for the day
+- Plan ahead for the next week, month, or even year
+- Add new tasks
+- Change new tasks
+- Create new habits
+- Reschedule existing tasks
 
-For Lab 4, I think this should contain:
-- A basic introduction to the Process: what is it, why is it necessary for the reader, etc. The reader should be a user (i.e., "Scheduler"), not a developer.
-- Any terminology we will need to introduce to the reader. This might include feature names or phrases like "Rigid Scheduling", hopefully nothing techy.
+...and more!
 
-The Table of Contents' format may change for Lab 4, but this is just to get the main pages set up.
+
+Before you can learn more about Gold Star, we'll keep things **simple:** how to navigate between different months and years, then how to view a specific date.
+
+By the end of this process, you'll be comfortable navigating our Calendar View and ready to schedule new tasks!
 
 # Navigation
 [Return to Homepage](https://github.com/mrallen-cs/cs411w-gold-lab3/wiki) &nbsp; &nbsp; &nbsp; [Return to List of Processes](processes) &nbsp; &nbsp; &nbsp; [[<- Previous Process Page]](processes) &nbsp; &nbsp; &nbsp; [[-> Next Process Page]](task-management) <br><br> [[-> Next Calendar View Page]](monthly-view)
