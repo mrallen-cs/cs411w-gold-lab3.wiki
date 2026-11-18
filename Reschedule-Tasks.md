@@ -3,7 +3,7 @@
 # Rescheduling an Unfinished Task
 <h3>Step 1.</h3> 
 <br>
-When entering Calendar View, you should see a label on the bottom left corner of the screen called "Overdue tasks". (See [Figure 1](#screenshots) for a label screenshot) 
+When entering Calendar View, you should see a label on the bottom left corner of the screen called "Overdue tasks". (See [Figure 1](reschedule-tasks#screenshots) for a label screenshot) 
 <br>
 This section organizes all incomplete tasks from any date before today's date.
 
@@ -42,6 +42,7 @@ productivity level.
 
 # Screenshots
 ![Gold Star's Rollover System](https://github.com/user-attachments/assets/1e9e553c-1719-4b01-a989-45eb79a0d05c)
+<br>
 *Figure 1: Rollover System*
 
 
