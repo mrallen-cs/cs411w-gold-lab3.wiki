@@ -16,7 +16,10 @@
 8. [How to Delete an Entire Habit Stack](delete-habit-stack)
 
 # What is Habit Stacking?
-Habit Stacking is a technique used to blend new habits in with existing habits. It entails adding a new habit that you desire to have alongside the habits you already do regularly to turn the new habit into a regular one without overwhelming yourself by taking on multiple new habits at once. 
+**Feature Status: Not Yet Implemented**
+
+Habit Stacking is a technique used to blend new habits in with existing habits. It entails adding a new habit that you desire to have alongside the habits you already do regularly to turn the new habit into a regular one without overwhelming yourself by taking on multiple new habits at once. However, the Habit Stacking Feature is not currently available in the Gold Star prototype. 
+
 
 # Navigation
 [Return to Homepage](https://github.com/mrallen-cs/cs411w-gold-lab3/wiki) &nbsp; &nbsp; &nbsp; [Return to List of Processes](processes) &nbsp; &nbsp; &nbsp; [[<- Previous Process Page]](adaptive) &nbsp; &nbsp; &nbsp; <br><br> [[-> Next Habit Stacking Page]](habit-gui)
