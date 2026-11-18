@@ -18,7 +18,7 @@ As of November 18th 2026, we have a simple scale from 1 to 5, but this may chang
 
 1 is a very low mood and productivity level, while 5 is the highest. The level you choose determines how many negotiable tasks you are safely allowed to do for that day.
 
-After selecting your Daily Mood, click "View Today's Schedule" to visit the Calendar View page. Here, you can add every task you may have for that day.
+The "View Today's Schedule" button currently does not take you to the Calendar View yet, but we intend on resolving that issue as soon as we can!
 
 <img width="535" height="535" alt="download" src="https://github.com/user-attachments/assets/72334e65-213c-4596-852f-03f34b6031e5" />
 
