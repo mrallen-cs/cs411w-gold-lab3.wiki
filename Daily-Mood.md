@@ -20,10 +20,6 @@ As of November 18th 2026, we have a simple scale from 1 to 5, but this may chang
 
 The "View Today's Schedule" button currently does not take you to the Calendar View yet, but we intend on resolving that issue as soon as we can!
 
-<img width="535" height="535" alt="download" src="https://github.com/user-attachments/assets/72334e65-213c-4596-852f-03f34b6031e5" />
-
-*Figure 1: Example of Daily Mood Check-In*
-
 
 # Navigation
 [Return to Homepage](https://github.com/mrallen-cs/cs411w-gold-lab3/wiki) &nbsp; &nbsp; &nbsp; [Return to List of Processes](processes) &nbsp; &nbsp; &nbsp; [[<- Previous Process Page]](priority) &nbsp; &nbsp; &nbsp; [[-> Next Process Page]](adaptive) <br><br> [[-> Next Daily Mood Check-In Page]](mood-gui)
