@@ -10,7 +10,7 @@
 
 ## Task Pages
 4. [How to Submit Daily Productivity Level](submit-productivity)
-5. [How to Reschedule Unfinished Tasks](reschedule-tasks)
+5. [How to Reschedule Tasks Using Gold Star's Rollover Scheduling System](reschedule-tasks)
 6. [How to View Gold Star's Schedule Readjustment](view-readjustment)
 
 # What is Adaptive Scheduling?
