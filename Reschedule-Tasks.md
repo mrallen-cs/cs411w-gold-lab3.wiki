@@ -1,16 +1,29 @@
 **Authors:** Matthew Allen, Aaron Brackett, Maggie Bragg, Jeffrey Bucher, Autumn Carey, Evelyn Faye, Miguel Looney, Lydia Nebuchadnezzar
 
 # Rescheduling an Unfinished Task
-The text below is from Lab 2 Section 3 as a placeholder. For Lab 4, we must express these details in a more "User Manual"-like wording.
+<h3>Step 1.</h3> 
+<br>
+When entering Calendar View, you should see a label on the bottom left corner of the screen called "Overdue tasks". (See [Figure 1](#screenshots) for a label screenshot) 
+<br>
+This section organizes all incomplete tasks from any date before today's date.
 
-3.1.5.2. Stimulus/Response Sequences
-Stimulus: The Scheduler selects an unfinished task to reschedule.
-Response: The system allows the Scheduler to move the unfinished task to another day.
-Stimulus: The Scheduler selects a new date for the unfinished task.
-Response: The system updates the task's scheduled date to reflect the Scheduler's selection.
+<h3>Step 2.</h3>
+<br>
+Select one of 3 options to handle your incomplete task: "Reschedule", "Delete", or "Decline". 
+<br>
+There is no right or wrong answer here. Pick what you think works best out of the 3!
 
-3.1.5.3.1. Unfinished Task Rescheduling (O: Nebuchadnezzar, M1: Looney, M2: Allen)
-The system shall allow the Scheduler to reschedule an unfinished task to a different date.
+<h4>What is "Reschedule"?</h4>
+<br>
+"Reschedule" lets you change the unfinished task's date and time into a new date and time.
+
+<h4>What is "Delete"?</h4>
+<br>
+"Delete" lets you delete the task completely.
+
+<h4>What is "Decline"?</h4>
+<br>
+"Decline" will temporarily hide the task until the Calendar View page is refreshed. This allows you to decide how to handle the task later.
 
 # Reviewing Daily Schedule Readjustment
 Figured we should split this into two. We may **reference** how the system handles adjusting schedules, but it should **not** be a technical explanation.
