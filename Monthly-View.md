@@ -11,7 +11,7 @@
 
 <img width="766" height="397" alt="image" src="https://github.com/user-attachments/assets/8a9ca21b-0b5f-4bb4-819b-d0bfa0687c48" />
 
-Figure 3: Monthly View for January 2027
+*Figure 3: Monthly View for January 2027*
 
 
 # Explanations
