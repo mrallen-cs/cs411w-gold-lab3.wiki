@@ -7,10 +7,10 @@ In this example, we will assume:
 - You followed all of the past steps in this process
 - A task may not have been added yet
 
-## Step 1
+### Step 1
 Click on any visible date in the Calendar View. In this example, we will use November 18th, 2026.
 
-## Step 2
+### Step 2
 You should see a new section appear on your screen: "Tasks for November 18th, 2026."
 
 Calendar View will always display "Tasks for", followed by the date you selected. 
