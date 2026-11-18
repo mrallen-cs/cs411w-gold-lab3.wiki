@@ -14,7 +14,7 @@
 # What is the Daily Mood Check-In?
 At the start of each day, you will be asked how you are feeling through our Daily Mood Check-In.
 
-As of November 18th 2026, we have a simple scale from 1 to 5, but this may change in the future.
+As of November 18th 2026, we have a simple scale from 1 to 5. This scale represents both your Daily Mood and Daily Productivity Level as 1 value, but this may change in the future.
 
 1 is a very low mood and productivity level, while 5 is the highest. The level you choose determines how many negotiable tasks you are safely allowed to do for that day.
 
