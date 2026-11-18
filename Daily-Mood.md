@@ -16,6 +16,9 @@ The Daily Mood Check-In is asked at the beginning of everyday. Which the user ha
 
 <img width="535" height="516" alt="Screenshot 2026-11-18 at 12 55 21 PM" src="https://github.com/user-attachments/assets/9e258aee-4d54-4b10-9527-25975d6333d7" />
 
+<img width="800" height="800" alt="download" src="https://github.com/user-attachments/assets/72334e65-213c-4596-852f-03f34b6031e5" />
+
+
 Once the user selects their productivity level for the day, they click 'View Today's Schedule' and it takes them to the calendar view and they can then add all the tasks they may have that day. 
 
 # Navigation
