@@ -22,13 +22,6 @@ There is no right or wrong answer here. Pick what you think works best out of al
 ### What is "Decline"?
 "Decline" will temporarily hide the task until the Calendar View page is refreshed. This allows you to decide how to handle the task later.
 
-# Reviewing Daily Schedule Readjustment
-**Feature still in progress**
-
-As of November 18th, 2026, Gold Star is still working on a new feature that will readjust your schedule's optional tasks based on a submitted productivity level.
-
-For now, our Calendar View is capable of demonstrating rescheduled tasks through our Rollover Scheduling System.
-
 
 # Screenshots
 ![Gold Star's Rollover System](https://github.com/user-attachments/assets/1e9e553c-1719-4b01-a989-45eb79a0d05c)
