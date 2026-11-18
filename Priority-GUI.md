@@ -1,7 +1,10 @@
 **Authors:** Matthew Allen, Aaron Brackett, Maggie Bragg, Jeffrey Bucher, Autumn Carey, Evelyn Faye, Miguel Looney, Lydia Nebuchadnezzar
 
 # Interface Screenshots
-Work in Progress. We need interface screenshots for Lab 4.
+
+While adding a task to their schedule for the day, the user will select the proper priority level. 
+<img width="504" height="600" alt="Untitled design (1)" src="https://github.com/user-attachments/assets/5b55bdc8-4932-4a13-a0f2-da04dc7add7d" />
+
 
 # Diagrams
 Heading placed here in case we need it for Lab 4.
