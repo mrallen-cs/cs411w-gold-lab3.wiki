@@ -8,33 +8,29 @@ In this example, we will assume:
 - A task may not have been added yet
 
 ## Step 1
-Click on any visible date in the Calendar View. In this example, we will use November 17th, 2026. ([Figure 1](#screenshots))
+Click on any visible date in the Calendar View. In this example, we will use November 18th, 2026.
 
 ## Step 2
-You should see a new section appear on your screen: "Tasks for November 17th, 2026." ([Figure 2](#screenshots))
+You should see a new section appear on your screen: "Tasks for November 18th, 2026."
 
 Calendar View will always display "Tasks for", followed by the date you selected. 
 
-You can also change the currently displayed date by clicking on another date. ([Figure 3](#screenshots))
+You can also change the currently displayed date by clicking on another date as shown in [Figure 1](#screenshots). 
+
+We used November 25th, 2026 as our next example. As you can see, the "Tasks" section will display "Tasks for November 25th, 2026".
 
 # Disclaimer
-You may notice in some images the "New Task Configuration" section. 
+You may notice the "New Task Configuration" section in [Figure 1](#screenshots)
 
 Don't worry, we'll learn more about how to add new tasks in our next process: [Task Management!](#task-management)
 
 
 # Screenshots
-<img width="766" height="397" alt="image" src="https://github.com/user-attachments/assets/9f991856-fc9d-4645-bd03-60c2b0efb3f0" />
+<img width="766" height="397" alt="selecting date" src="https://github.com/user-attachments/assets/93951b20-9e4a-48cc-a985-36558ad6ef5c" />
 
-*Figure 1: Hovering Over an Example Date*
+*Figure 1: Selecting Example Dates*
 
-<img width="766" height="397" alt="image" src="https://github.com/user-attachments/assets/cceb29e9-2b5a-4dac-9354-1c7d258a2a5b" />
 
-*Figure 2: Showing the "Tasks For" Section Using an Example Date*
-
-<img width="766" height="397" alt="image" src="https://github.com/user-attachments/assets/2284e637-96c1-4228-853c-6e9c8c3bf591" />
-
-*Figure 3: Showing a Different Date*
 
 # Navigation
 [Return to Homepage](https://github.com/mrallen-cs/cs411w-gold-lab3/wiki) &nbsp; &nbsp; &nbsp; [Return to Table of Contents](calendar-view) &nbsp; &nbsp; &nbsp; [[<- Previous Page]](changing-months-and-years)
