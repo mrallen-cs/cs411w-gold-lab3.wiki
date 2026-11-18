@@ -1,28 +1,25 @@
 **Authors:** Matthew Allen, Aaron Brackett, Maggie Bragg, Jeffrey Bucher, Autumn Carey, Evelyn Faye, Miguel Looney, Lydia Nebuchadnezzar
 
 # Selecting a Mood
-The text below is from Lab 2 Section 3 as a placeholder. For Lab 4, we must express these details in a more "User Manual"-like wording.
+### Step 1
+You should see a section that says "Today's Productivity Level". Beneath it is a button that says "Choose One" for you to choose your Productivity Level.
 
-3.1.4.1. Introduction/Purpose
-Daily Mood Check-In allows Schedulers to record their current mood when using Gold Star.
-This feature helps Schedulers reflect on their emotional state while managing daily tasks.
-Schedulers can select a mood which best represents how they are feeling.
+Click the "Choose One" button.
 
-3.1.4.2. Stimulus/Response Sequence
-Stimulus: The Scheduler selects a mood for daily check-in.
-Response: Gold Star saves the selected mood for the Scheduler's daily check-in.
+### Step 2
+After clicking the "Choose One" button, you should see multiple options: numbers from 1 through 5.
 
-3.1.4.3.1. Daily Mood Check-In (O: Nebuchadnezzar)
-The system shall allow the Scheduler to specify a mood for their daily check-in.
+Currently, the Mood and Productivity Level are one unified metric. In a future version, we hope to keep them separate for more fine-grained scheduling decisions!
 
-3.1.4.3.2. Store Daily Mood Check-In (O: Nebuchadnezzar)
-The system shall save the mood specified by the Scheduler for their daily check-in.
+Remember that 1 is meant to be your lowest mood and Productivity Level, while 5 is intended to be the highest Productivity Level.
 
-3.1.4.3.3. Edit Daily Mood Check-In (O: Nebuchadnezzar)
-The system shall allow the Scheduler to edit their mood throughout the day.
+If you are not feeling well or you feel your productivity is low, selecting a lower number is recommended.
+
+If you are feeling highly productive, selecting a higher number is recommended instead.
 
 # Screenshots
-May not be necessary, but listed here in case we need it.
+<img width="766" height="397" alt="selecting productivity" src="https://github.com/user-attachments/assets/e6f4bbc8-e80a-464e-abce-dd90c8e6d3c6" />
+
 
 # Navigation
 [Return to Homepage](https://github.com/mrallen-cs/cs411w-gold-lab3/wiki) &nbsp; &nbsp; &nbsp; [Return to Table of Contents](daily-mood) &nbsp; &nbsp; &nbsp; [[<- Previous Page]](mood-gui) &nbsp; &nbsp; &nbsp; [[-> Next Page]](edit-mood)
