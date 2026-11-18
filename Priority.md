@@ -12,9 +12,24 @@
 4. [How to Edit Task Priority Levels](edit-priority)
 
 # What is a Task Priority Level?
-Task Priority Level is a measurement of how important that task is for the user that day. A low priority level is something that if not completed it is not detrimental to the user, examples can be, walking the dog, doing the dishes, mowing the lawn, watching the news. Medium priority levels, can be things like reading a book for class, cleaning the house, or even getting your car inspected. These tasks have more weight to them compared to the low priority level. High priority level tasks are generally going to be their non-negotiable tasks, which could include, work, school, doctor appointments, etc.
+Task Priority Levels measure the importance of a task from your schedule.
 
-When the user adds a task to their day, they have the ability to set the level than. They have the three different options, they have the ability to give a task a low priority level but also set it as non-negotiable. Likewise, a high priority level task can be considered negotiable if the user sees fit.
+There are 3 types of Priority Levels available to choose from:
+- **Low**
+- **Medium**
+- **High**
+
+A **Low Priority Level** is intended for tasks not detrimental for you if they are not completed in time. Examples may include doing the dishes or mowing the lawn.
+
+A **Medium Priority Level** has more weight to them. These may not always be non-negotiable tasks, but failing to complete them may involve a more significant outcome. Examples may include class readings, cleaning the house, or car inspections.
+
+A **High Priority Level** is intended for the utmost important non-negotiable tasks. These may include work, school, or appointments.
+
+At the end of the day, it is your decision what constitutes a Low, Medium, or High Priority Level Task! When adding a task to your day, you have the ability to set the Task Priority Level. 
+
+Some tasks may be non-negotiable, but have a Low Priority Level. Likewise, a High Priority Level Task can also be considered negotiable.
+
+We believe this offers more flexibility when choosing each task's importance in your routine!
 
 # Navigation
 [Return to Homepage](https://github.com/mrallen-cs/cs411w-gold-lab3/wiki) &nbsp; &nbsp; &nbsp; [Return to List of Processes](processes) &nbsp; &nbsp; &nbsp; [[<- Previous Process Page]](task-management) &nbsp; &nbsp; &nbsp; [[-> Next Process Page]](daily-mood) <br><br> [[-> Next Task Priority Level Page]](priority-gui)
