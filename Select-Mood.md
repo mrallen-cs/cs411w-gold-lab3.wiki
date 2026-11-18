@@ -1,5 +1,11 @@
 **Authors:** Matthew Allen, Aaron Brackett, Maggie Bragg, Jeffrey Bucher, Autumn Carey, Evelyn Faye, Miguel Looney, Lydia Nebuchadnezzar
 
+
+# Disclaimer
+As of November 18th, 2026, we have a simple scale from 1-5. This scale represents both your Daily Mood and Daily Productivity Level simultaneously.
+
+In a future version, this tutorial will change to better understand our new Mood scale.
+
 # Selecting a Mood
 ### Step 1
 You should see a section that says "Today's Productivity Level". Beneath it is a button that says "Choose One" for you to choose your Productivity Level.
