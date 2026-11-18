@@ -69,10 +69,11 @@ If your task appears with the correct information, it has been successfully adde
 
 # Screenshots
 
-## Figure 1: New Task Configuration
-[INSERT NEW TASK CONFIGURATION SCREENSHOT OR GIF HERE]
+## Figure 1: Adding a Calendar Task
 
-**Figure 1:** The New Task Configuration section allows you to enter task details, assign a priority level, and select whether the task is non-negotiable.
+<img width="722" height="620" alt="chrome_a6tpPUgfu1" src="https://github.com/user-attachments/assets/fae69894-2c9f-401a-ba71-1b31a1c2faa5" />
+
+**Figure 1:** Demonstration of creating a Calendar Task in Gold Star. The user enters the task name, selects a date and time, assigns a priority level, and clicks **Add a New Task**. The newly created task then appears under its scheduled date.
 
 # Navigation
 [Return to Homepage](https://github.com/mrallen-cs/cs411w-gold-lab3/wiki) &nbsp; &nbsp; &nbsp; [Return to Table of Contents](task-management) &nbsp; &nbsp; &nbsp; [[<- Previous Page]](task-management-gui) &nbsp; &nbsp; &nbsp; [[-> Next Page]](edit-task)
