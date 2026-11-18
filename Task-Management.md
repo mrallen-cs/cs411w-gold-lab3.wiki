@@ -14,16 +14,28 @@
 6. [How to Delete a Calendar Task](delete-task)
 
 # What is a Calendar Task?
-From what I understood, processes serve as the high-level explanation of our System Features from Lab 2. Interfaces serve as UI/"figure" references, while tasks are the individual functionalities ("e.g., how to log in, how to add a contact, how to not download more RAM")
+A Calendar Task is an activity or responsibility that you schedule within Gold Star's Calendar View. Calendar Tasks help you organize your daily responsibilities, keep track of upcoming activities, and manage your schedule in one place.
 
-For Lab 4, I think this should contain:
-- A basic introduction to the Process: what is it, why is it necessary for the reader, etc. The reader should be a user (i.e., "Scheduler"), not a developer.
-- Any terminology we will need to introduce to the reader. This might include feature names or phrases like "Rigid Scheduling", hopefully nothing techy.
+When creating a Calendar Task, you can specify its name, scheduled date, start and end times, priority level, and whether the task is negotiable or non-negotiable.
 
-The Table of Contents' format may change for Lab 4, but this is just to get the main pages set up.
+### Important Terms:
+
+* **Task Priority**: Indicates how important a task is. Tasks can be assigned a High, Medium, or Low priority level.
+* **Negotiable Task**: A task that can be adjusted based on your daily schedule and productivity.
+* **Non-Negotiable Task**: A task that remains part of your schedule regardless of your daily productivity level.
 
 # What is Task Management?
-Same idea as the last section. I split this into two parts in case we needed to specify each part separately.
+Task Management is a feature in Gold Star that allows you to create, organize, and manage your scheduled activities. Whether you're planning your day or adjusting your schedule, Task Management helps you keep track of your responsibilities.
+
+### What Can You Do With Task Management?
+*  **Add Calendar Tasks:** Create new tasks with specific dates, times, and priority levels.
+*  **Edit Calendar Tasks:** Update existing task details when your plans change.
+*  **Delete Calendar Tasks:** Remove tasks that are no longer necessary.
+*  **Set Task Priorities:** Organize tasks based on their importance.
+
+Task Management works alongside Gold Star's Calendar View, allowing you to view your scheduled activities and make adjustments as needed.
+
+For step-by-step instructions on creating, editing, or deleting tasks, select one of the Task Pages listed in the Table of Contents above.
 
 # Navigation
 [Return to Homepage](https://github.com/mrallen-cs/cs411w-gold-lab3/wiki) &nbsp; &nbsp; &nbsp; [Return to List of Processes](processes) &nbsp; &nbsp; &nbsp; [[<- Previous Process Page]](calendar-view) &nbsp; &nbsp; &nbsp; [[-> Next Process Page]](priority) <br><br> [[-> Next Task Management Page]](task-management-gui)
