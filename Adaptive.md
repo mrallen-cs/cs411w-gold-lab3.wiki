@@ -14,12 +14,11 @@
 6. [How to View Gold Star's Schedule Readjustment](view-readjustment)
 
 # What is Adaptive Scheduling?
+Adaptive Scheduling is what helps us adjust our schedules to address the unexpected. Life is messy sometimes: real-time changes, unexpected disruptions, and new information affect our schedule's effectiveness.
 
-Adaptive scheduling is a dynamic method of managing timelines, resources, or tasks that continuously adjusts to real-time changes, unexpected disruptions, and new data rather than following a rigid, fixed plan.
+We offer the ability to edit or update schedules as new changes happen. You can move tasks to new dates, or even delete tasks entirely if necessary. 
 
-It is necessary because no one has a day that always goes as planned. Things come up and the user needs the ability to change or update their schedule. With adaptive scheduling, the user is able to move a task to another date, or even delete it entirely if they need to. This helps give them control over their tasks and lowers the issue of feeling overwhelmed or have anxiety for not being able to complete all their tasks. 
-
-
+Adaptive Scheduling gives you absolute control over how tasks are scheduled on Gold Star, lowering your concerns of feeling overwhelmed or behind.
 
 # What is a Daily Productivity Level?
 
