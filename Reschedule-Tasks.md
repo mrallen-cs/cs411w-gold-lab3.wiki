@@ -28,9 +28,9 @@ The system shall adjust the proposed daily task schedule based on the Scheduler'
 productivity level.
 
 # Screenshots
-<img width="1137" height="484" alt="rollover_system_resized" src="https://github.com/user-attachments/assets/1e9e553c-1719-4b01-a989-45eb79a0d05c" />
-<br>
-<h3><strong>Figure 1. Rollover Scheduling Interface</strong></h3>
+![Gold Star's Rollover System](https://github.com/user-attachments/assets/1e9e553c-1719-4b01-a989-45eb79a0d05c)
+*Figure 1: Rollover System*
+
 
 
 # Navigation
