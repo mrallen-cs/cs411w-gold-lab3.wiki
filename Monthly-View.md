@@ -1,15 +1,15 @@
 **Authors:** Matthew Allen, Aaron Brackett, Maggie Bragg, Jeffrey Bucher, Autumn Carey, Evelyn Faye, Miguel Looney, Lydia Nebuchadnezzar
 
 # Interface Screenshots
-<img width="766" height="397" alt="image" src="https://github.com/user-attachments/assets/bc3d916c-8510-452e-82dc-1dad4ad09878" />
+<img width="766" height="397" alt="image" src="https://github.com/user-attachments/assets/9c97a721-68da-404e-8e7f-8572c5c45fe7" />
 
 *Figure 1: Monthly View for November 2026*
 
-<img width="766" height="397" alt="image" src="https://github.com/user-attachments/assets/23fdb1d6-2c6c-43bb-bd1a-90bd8a66ec55" />
+<img width="766" height="397" alt="image" src="https://github.com/user-attachments/assets/38b12bc0-1f08-4c6b-bee5-9ca7a9223fcc" />
 
 *Figure 2: Monthly View for October 2026*
 
-<img width="766" height="397" alt="image" src="https://github.com/user-attachments/assets/8a9ca21b-0b5f-4bb4-819b-d0bfa0687c48" />
+<img width="766" height="397" alt="image" src="https://github.com/user-attachments/assets/ef7f9e0b-bc4b-4070-bc58-18bd7c936072" />
 
 *Figure 3: Monthly View for January 2027*
 
