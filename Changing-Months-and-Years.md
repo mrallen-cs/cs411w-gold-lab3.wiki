@@ -1,25 +1,18 @@
 **Authors:** Matthew Allen, Aaron Brackett, Maggie Bragg, Jeffrey Bucher, Autumn Carey, Evelyn Faye, Miguel Looney, Lydia Nebuchadnezzar
 
-# Disclaimer
-All buttons circled in orange are only circled in this page for the sake of navigation. They will **not** appear circled like this in the real program.
-
 # The "Previous Month" Option
-To visit a past month, select the button located near the top left corner of the calendar. (See [Figure 1](#screenshots) where this button is located.)
+To visit a past month, select the button located near the top left corner of the calendar.
 
-When you click this button, it will take you exactly 1 month before the month that is displayed in your Calendar View. 
+When you click this button, it will take you exactly 1 month before the month that is displayed in your Calendar View. In our example, we moved from November 2026 to October 2026.
 
-In our example, we moved from November 2026 ([Figure 1](#screenshots)) to October 2026 ([Figure 2](#screenshots)).
-
-When going to a past month, we can keep going to see previous years like in [Figure 3](#screenshots).
+When going to a past month, we can keep going to see previous years like near the end of [Figure 1](#screenshots).
 
 # The "Next Month" Option
-To visit a future month, select the button located near the top right corner of the calendar. (See [Figure 4](#screenshots) where this button is located.)
+To visit a future month, select the button located near the top right corner of the calendar.
 
-When you click this button, it will take you exactly 1 month after the month that is displayed in your Calendar View. 
+When you click this button, it will take you exactly 1 month after the month that is displayed in your Calendar View. In our example, we moved from November 2026 to December 2026.
 
-In our example, we moved from November 2026 ([Figure 1](#screenshots)) to December 2026 ([Figure 2](#screenshots)).
-
-When going to a future month, we can keep going to see future years like in [Figure 6](#screenshots).
+When going to a future month, we can keep going to see future years like near the end of [Figure 2](#screenshots).
 
 # The "Jump" Option
 The "Previous Month" and "Next Month" buttons only take you up or down by 1 month every single click. Sometimes that's just too tedious.
@@ -28,37 +21,21 @@ Instead you can select which month and year you wish to navigate to. For now, ou
 
 Any years outside of these ranges will still need to be visited manually using the "Previous Month" and "Next Month" options.
 
-You can see how the "Jump" Option works in [Figure 7](#screenshots)
+You can see how the "Jump" Option works in [Figure 3](#screenshots)
 
 
 # Screenshots
-<img width="766" height="397" alt="image" src="https://github.com/user-attachments/assets/a53b9673-b6da-436d-92c4-0d4def3748c8" />
+<img width="766" height="397" alt="past month option" src="https://github.com/user-attachments/assets/9cff9537-de4e-462d-b67e-736cd548b379" />
 
-*Figure 1: Monthly View for November 2026, Showing the "Previous Month" Option*
+*Figure 1: Showing the "Previous Month" Option*
 
-<img width="766" height="397" alt="image" src="https://github.com/user-attachments/assets/23fdb1d6-2c6c-43bb-bd1a-90bd8a66ec55" />
+<img width="766" height="397" alt="next month option" src="https://github.com/user-attachments/assets/2ffcd593-ee60-46e5-84fa-939728a36e4f" />
 
-*Figure 2: Monthly View for October 2026*
+*Figure 2: Showing the "Next Month" Option*
 
-<img width="766" height="397" alt="image" src="https://github.com/user-attachments/assets/7fd88651-5c2b-4667-b9b0-9420b9fb6fda" />
+<img width="766" height="397" alt="jump option" src="https://github.com/user-attachments/assets/21227ecc-7771-4c91-b107-eca5579a7f6f" />
 
-*Figure 3: Monthly View for December 2025*
-
-<img width="766" height="397" alt="image" src="https://github.com/user-attachments/assets/efc9be9c-2a66-41b8-8c63-a36d5b6b6a4f" />
-
-*Figure 4: Monthly View for November 2026, Showing the "Next Month" Option*
-
-<img width="766" height="397" alt="image" src="https://github.com/user-attachments/assets/4d17680f-22b5-4ed3-9bc9-063402ad9263" />
-
-*Figure 5: Monthly View for December 2026*
-
-<img width="766" height="397" alt="image" src="https://github.com/user-attachments/assets/27b9f227-f37c-45a4-97f8-35ac2f10edd8" />
-
-*Figure 6: Monthly View for January 2027*
-
-<img width="766" height="397" alt="image" src="https://github.com/user-attachments/assets/ca397f51-869c-4a1a-a500-c34c7d2230d9" />
-
-*Figure 7: The "Jump" Option.*
+*Figure 3: Showing the "Jump" Option*
 
 # Navigation
 [Return to Homepage](https://github.com/mrallen-cs/cs411w-gold-lab3/wiki) &nbsp; &nbsp; &nbsp; [Return to Table of Contents](calendar-view) &nbsp; &nbsp; &nbsp; [[<- Previous Page]](daily-view) &nbsp; &nbsp; &nbsp; [[-> Next Page]](select-date)
