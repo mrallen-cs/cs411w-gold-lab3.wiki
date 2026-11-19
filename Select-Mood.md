@@ -8,7 +8,9 @@ In a future version, this tutorial will change to better understand our new Mood
 
 # Selecting a Mood
 ### Step 1
-You should see a section that says "Today's Productivity Level". Beneath it is a button that says "Choose One" for you to select a Productivity Level.
+You should see a section that says "Today's Productivity Level". 
+
+Beneath it is a dropdown button that says "Choose One" for you to select a Productivity Level.
 
 Click the "Choose One" button.
 
