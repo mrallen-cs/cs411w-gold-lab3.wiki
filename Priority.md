@@ -21,7 +21,7 @@ There are 3 types of Priority Levels available to choose from:
 
 A **Low Priority Level** is intended for tasks not detrimental for you if they are not completed in time. Examples may include doing the dishes or mowing the lawn.
 
-A **Medium Priority Level** has more weight to them. These may not always be non-negotiable tasks, but failing to complete them may involve a more significant outcome. Examples may include class readings, cleaning the house, or car inspections.
+A **Medium Priority Level** has more weight for task completion. Medium does not always mean the task is non-negotiable, but failing to complete them may involve a more significant outcome. Examples may include class readings, cleaning the house, or car inspections.
 
 A **High Priority Level** is intended for the utmost important non-negotiable tasks. These may include work, school, or appointments.
 
