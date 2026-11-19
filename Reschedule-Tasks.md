@@ -13,6 +13,7 @@ Select one of 3 options to handle your incomplete task: "Reschedule", "Delete", 
 
 There is no right or wrong answer here. Pick what you think works best out of all 3!
 
+### Info
 ### What is "Reschedule"?
 "Reschedule" lets you change the unfinished task's date and time into a new date and time.
 
