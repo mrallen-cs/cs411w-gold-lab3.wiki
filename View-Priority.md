@@ -14,7 +14,8 @@ Gold Star supports three priority levels:
 For additional instructions on viewing or editing other task information, see [Editing Tasks](https://github.com/mrallen-cs/cs411w-gold-lab3/wiki/Edit-Task).
 
 # Screenshots
-Screenshots will be added.
+<img width="456" height="364" alt="Code_c0a2QrjLy1" src="https://github.com/user-attachments/assets/2ecb13b2-3dcc-4efb-9b98-2fdab30aec15" />
+
 
 # Navigation
 [Return to Homepage](https://github.com/mrallen-cs/cs411w-gold-lab3/wiki) &nbsp; &nbsp; &nbsp; [Return to Table of Contents](priority) &nbsp; &nbsp; &nbsp;[[<- Previous Page]](priority-gui) &nbsp; &nbsp; &nbsp; [[-> Next Page]](edit-priority)
