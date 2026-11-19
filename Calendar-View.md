@@ -17,9 +17,8 @@ Calendar View is more than just a calendar. It is our central hub page where you
 - View your schedule for the day
 - Plan ahead for the next week, month, or even year
 - Add new tasks
-- Change new tasks
-- Create new habits
-- Reschedule existing tasks
+- Create new habits (Work in Progress)
+- Reschedule existing tasks (Work in Progress)
 
 ...and more!
 
