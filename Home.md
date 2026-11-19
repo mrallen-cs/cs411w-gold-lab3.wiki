@@ -43,7 +43,7 @@ This contains a list of References we have cited in our formal Gold Star reports
 
 This is a comprehensive list of errors you may see when using Gold Star. 
 
-Some Error Messages can be handled on your side, while other Error Messages may be an issue with the server program or database.
+Some errors can be handled on your side, while other errors may be an issue with our server program or database.
 
 ## Extra Links
 1. [ODU Website](https://www.odu.edu)
