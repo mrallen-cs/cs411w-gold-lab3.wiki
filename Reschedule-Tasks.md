@@ -2,7 +2,7 @@
 
 # Rescheduling an Unfinished Task
 ### Step 1.
-When entering Calendar View, you should see a label on the bottom left corner of the screen called "Overdue tasks". (See [Figure 1](references) for a label screenshot.)
+When entering Calendar View, you should see a label on the bottom left corner of the screen called "Overdue tasks". Please see [Figure 1](#screenshots) for a label screenshot.
 
 
 This section organizes all incomplete tasks from any date before today's date.
