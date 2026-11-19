@@ -50,5 +50,5 @@ Some errors can be handled on your side, while other errors may be an issue with
 ## Extra Links
 1. [ODU Website](https://www.odu.edu)
 2. [ODU Computer Science Department Website](https://www.odu.edu)
-3. [GitHub Pages Version of Site](https://mrallen-cs.github.io/cs411w-gold-lab3/)
-4. [GitHub Wiki Version of Site](https://github.com/mrallen-cs/cs411w-gold-lab3/wiki)
+3. [Early GitHub Pages Version of Site](https://mrallen-cs.github.io/cs411w-gold-lab3/)
+4. [Current GitHub Wiki Version of Site](https://github.com/mrallen-cs/cs411w-gold-lab3/wiki)
