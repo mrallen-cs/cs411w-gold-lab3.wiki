@@ -16,6 +16,8 @@ After clicking the "Choose One" button, you should see multiple options: numbers
 
 Currently, the Mood and Productivity Level are one unified metric. In a future version, we hope to keep them separate for more fine-grained scheduling decisions!
 
+[Figure 1](#figure-1) shows how to do both steps.
+
 ### Info
 Remember that 1 is meant to be your lowest mood and Productivity Level, while 5 is intended to be the highest Productivity Level.
 
