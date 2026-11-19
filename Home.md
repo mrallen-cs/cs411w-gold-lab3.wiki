@@ -23,9 +23,9 @@ This is the Gold Star Interfaces Table of Contents. You will get to see images o
 
 3. [Gold Star Tasks](tasks)
 
-This is the Gold Star Tasks Interfaces Table of Contents. This is where the Manual's steps reside. 
+This is the Gold Star Tasks Interfaces Table of Contents. This is where you learn how to do certain activities in Gold Star.
 
-If you wish to view each step organized by System Feature, please check out one of our Process links under ["Gold Star Processes"](processes)!
+If you wish to view each activity organized by system feature, please check out one of our Process links within "Gold Star Processes"!
 
 4. [Gold Star Website](https://mbrag003.github.io/CS410-411W-Gold/)
 
@@ -33,7 +33,7 @@ This is our official website.
 
 5. [Gold Star Glossary & Definitions](glossary)
 
-This is a glossary filled with official Gold Star terminology.
+This is a glossary filled with official Gold Star definitions.
 
 6. [References](references)
 
