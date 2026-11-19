@@ -4,9 +4,9 @@
 
 Gold Star allows you to create and schedule tasks through its Calendar View. You can assign each task a date, time, priority level, and non-negotiable status to help organize your daily responsibilities.
 
-The following instructions explain how to add a new Calendar Task.
+The instructions below explain how to add a new Calendar Task:
 
-## How to Add a Calendar Task
+# How to Add a Calendar Task
 
 ### Step 1: Open Calendar View
 
@@ -69,11 +69,11 @@ If your task appears with the correct information, it has been successfully adde
 
 # Screenshots
 
-## Figure 1: Adding a Calendar Task
+## Figure 1
 
 <img width="722" height="620" alt="chrome_a6tpPUgfu1" src="https://github.com/user-attachments/assets/fae69894-2c9f-401a-ba71-1b31a1c2faa5" />
 
-**Figure 1:** Demonstration of adding a Calendar Task in Gold Star. The user enters the task information, selects a date and time, assigns a priority level, and clicks **Add a New Task**. The newly created task then appears under its scheduled date.
+*Figure 1: Demonstration of Adding a Calendar Task*
 
 # Navigation
 [Return to Homepage](https://github.com/mrallen-cs/cs411w-gold-lab3/wiki) &nbsp; &nbsp; &nbsp; [Return to Table of Contents](task-management) &nbsp; &nbsp; &nbsp; [[<- Previous Page]](task-management-gui) &nbsp; &nbsp; &nbsp; [[-> Next Page]](edit-task)
