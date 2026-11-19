@@ -35,7 +35,7 @@ The "View Today's Schedule" button currently does not take you to the Calendar V
 # Why Do We Use Daily Productivity Levels?
 Our Gold Star system uses a special equation to give you an idea of what you can do based on your current Productivity Level. 
 
-Although it is still a work in progress, our intention is simple: recommendations are not set in stone. 
+Although it is still a work in progress, our intention is **simple:** recommendations are not set in stone. 
 
 You can follow the recommendation, or even work on more tasks than what is recommended. 
 
