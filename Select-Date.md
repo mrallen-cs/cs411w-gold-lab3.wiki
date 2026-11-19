@@ -5,7 +5,7 @@ Now that you know how to navigate months, how do we select and view an actual da
 
 In this example, we will assume:
 - You followed all of the past steps in this process
-- A task may not have been added yet
+- A task was not added yet
 
 ### Step 1
 Click on any visible date in the Calendar View. In this example, we will use November 18th, 2026.
