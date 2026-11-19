@@ -74,3 +74,5 @@ If the error still persists, please notify Team Gold as soon as possible!
 This is from a feature that is still currently in progress. Its intention is to verify you have a valid Productivity Level submitted to Gold Star. 
 
 For now, you may only select one of the Productivity Levels between 1 through 5.
+
+[Return to Homepage](https://github.com/mrallen-cs/cs411w-gold-lab3/wiki)
