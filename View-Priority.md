@@ -19,7 +19,7 @@ Gold Star supports three priority levels:
 
 For additional instructions on editing other task information, see [Editing Tasks](https://github.com/mrallen-cs/cs411w-gold-lab3/wiki/Edit-Task). 
 
-Do note this section, and our task edit feature, are both a work in progress.
+Do note the "Editing Tasks" section, and our task editing feature, are both a work in progress.
 
 # Viewing Priority Levels within "Add Tasks for Today" Screen
 This assumes you already know how to navigate to the "Add Tasks for Today" screen
