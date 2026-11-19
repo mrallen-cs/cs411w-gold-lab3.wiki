@@ -8,7 +8,7 @@ To visit a past month, select the button located near the top left corner of the
 When you click this button, it will take you exactly 1 month before the month that is displayed in your Calendar View. In our example, we moved from November 2026 to October 2026.
 
 ### Info
-When going to a past month, we can keep going to see previous years like near the end of [Figure 1](#screenshots).
+When going to a past month, we can keep going to see previous years like near the end of [Figure 1](#figure-1).
 
 # The "Next Month" Option
 ### Step 1
@@ -18,7 +18,7 @@ To visit a future month, select the button located near the top right corner of 
 When you click this button, it will take you exactly 1 month after the month that is displayed in your Calendar View. In our example, we moved from November 2026 to December 2026.
 
 ### Info
-When going to a future month, we can keep going to see future years like near the end of [Figure 2](#screenshots).
+When going to a future month, we can keep going to see future years like near the end of [Figure 2](#figure-2).
 
 # The "Jump" Option
 
@@ -35,17 +35,21 @@ Instead you can select which month and year you wish to navigate to. For now, ou
 
 Any years outside of these ranges will still need to be visited manually using the "Previous Month" and "Next Month" options.
 
-You can see how the "Jump" Option works in [Figure 3](#screenshots)
+You can see how the "Jump" Option works in [Figure 3](#figure-3)
 
 # Screenshots
+
+## Figure 1
 <img width="766" height="397" alt="past month option" src="https://github.com/user-attachments/assets/9cff9537-de4e-462d-b67e-736cd548b379" />
 
 *Figure 1: Showing the "Previous Month" Option*
 
+## Figure 2
 <img width="766" height="397" alt="next month option" src="https://github.com/user-attachments/assets/2ffcd593-ee60-46e5-84fa-939728a36e4f" />
 
 *Figure 2: Showing the "Next Month" Option*
 
+## Figure 3
 <img width="766" height="397" alt="jump option" src="https://github.com/user-attachments/assets/21227ecc-7771-4c91-b107-eca5579a7f6f" />
 
 *Figure 3: Showing the "Jump" Option*
