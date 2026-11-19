@@ -22,7 +22,7 @@ We used November 25th, 2026 as our next example. As you can see, the "Tasks" sec
 # Disclaimer
 You may notice the "New Task Configuration" section in [Figure 1](#figure-1)
 
-Don't worry, we'll learn more about how to add new tasks in our next process: [Task Management!](#task-management)
+Don't worry, we'll learn more about how to add new tasks in our next process: [Task Management!](task-management)
 
 
 # Screenshots
