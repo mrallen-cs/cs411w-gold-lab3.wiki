@@ -4,9 +4,9 @@
 
 Gold Star allows you to remove tasks from your Calendar View when they are no longer needed. Deleting a task permanently removes it from your schedule.
 
-The following instructions explain how to delete an existing Calendar Task.
+The instructions below explain how to delete an existing Calendar Task:
 
-## How to Delete a Calendar Task
+# How to Delete a Calendar Task
 
 ### Step 1: Open Calendar View
 
@@ -49,12 +49,11 @@ If the task is no longer listed, it has been successfully deleted.
 
 # Screenshots
 
-## Figure 1: Deleting a Calendar Task
+## Figure 1
 
 <img width="831" height="566" alt="chrome_BprlCHiVax" src="https://github.com/user-attachments/assets/0b0a15de-e815-4588-aee4-67bf364bb1b1" />
 
-
-**Figure 1**: Demonstration of deleting a Calendar Task in Gold Star. The user selects **Delete Task**, confirms the deletion by clicking **OK**, and receives a confirmation message indicating that the task was successfully removed.
+*Figure 1: Demonstration of Deleting a Calendar Task*
 
 # Navigation
 [Return to Homepage](https://github.com/mrallen-cs/cs411w-gold-lab3/wiki) &nbsp; &nbsp; &nbsp; [Return to Table of Contents](task-management) &nbsp; &nbsp; &nbsp; [[<- Previous Page]](edit-task)
