@@ -1,5 +1,10 @@
 **Authors:** Matthew Allen, Aaron Brackett, Maggie Bragg, Jeffrey Bucher, Autumn Carey, Evelyn Faye, Miguel Looney, Lydia Nebuchadnezzar
 
+# Disclaimer
+The arrow in [Figure 7](#figure-7) is intended to clarify the task appears in a different date. This arrow does not appear in the real program.
+
+The dot in [Figure 7](#figure-7) is a Gold Star feature intended to show if at least 1 task is saved to the specified date. This dot appears in the real program.
+
 # Interface Screenshots
 
 ## Figure 1
@@ -53,11 +58,6 @@ In [Figure 4](#figure-4), we moved a task from November 18th, 2026 to November 2
 [Figure 6](#figure-6) shows what happens when you reschedule an overdue task.
 
 [Figure 7](#figure-7) is a demonstration of the task appearing in a different calendar date.
-
-# Disclaimer
-The arrow in [Figure 7](#figure-7) is intended to clarify the task appears in a different date. This arrow does not appear in the real program.
-
-The dot in [Figure 7](#figure-7) is a Gold Star feature intended to show if at least 1 task is saved to the specified date. This dot appears in the real program.
 
 # Navigation
 [Return to Homepage](https://github.com/mrallen-cs/cs411w-gold-lab3/wiki) &nbsp; &nbsp; &nbsp; [Return to Table of Contents](adaptive) &nbsp; &nbsp; &nbsp; [[<- Previous Page]](adaptive) &nbsp; &nbsp; &nbsp; [[-> Next Page]](submit-productivity)
