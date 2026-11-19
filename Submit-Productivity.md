@@ -1,21 +1,31 @@
 **Authors:** Matthew Allen, Aaron Brackett, Maggie Bragg, Jeffrey Bucher, Autumn Carey, Evelyn Faye, Miguel Looney, Lydia Nebuchadnezzar
 
+# Disclaimer
+As of November 18th, 2026, we have a simple scale from 1-5. This scale represents both your Daily Mood and Daily Productivity Level simultaneously.
+
+In a future version, this tutorial will change to better understand our new Productivity Level scale.
+
 # Submitting a Daily Productivity Level
-The text below is from Lab 2 Section 3 as a placeholder. For Lab 4, we must express these details in a more "User Manual"-like wording.
+### Step 1
+You should see a section that says "Today's Productivity Level". Beneath it is a button that says "Choose One" for you to choose your Productivity Level.
 
-3.1.5.1. Introduction/Purpose
-Adaptive Scheduling allows Schedulers to adjust their daily schedules when unexpected events
-occur, or when they are unable to complete planned tasks. Unfinished tasks can be rescheduled
-to another date, allowing Schedulers to maintain flexibility without penalization for missed tasks.
-The system also adjusts proposed daily schedules based on the Scheduler's selected productivity
-level, the Scheduler's mood, and task priorities to manage daily responsibilities.
+Click the "Choose One" button.
 
-Stimulus: The Scheduler submits their daily Productivity level.
-Response: The system adjusts the proposed daily schedule based on the Scheduler's selected
-productivity level.
+### Step 2
+After clicking the "Choose One" button, you should see multiple options: numbers from 1 through 5.
+
+Currently, the Mood and Productivity Level are one unified metric. In a future version, we hope to keep them separate for more fine-grained scheduling decisions!
+
+Remember that 1 is meant to be your lowest mood and Productivity Level, while 5 is intended to be the highest Productivity Level.
+
+If you are not feeling well or you feel your productivity is low, selecting a lower number is recommended.
+
+If you are feeling highly productive, selecting a higher number is recommended instead.
 
 # Screenshots
-May not be necessary, but listed here in case we need it.
+<img width="766" height="397" alt="selecting productivity" src="https://github.com/user-attachments/assets/e6f4bbc8-e80a-464e-abce-dd90c8e6d3c6" />
+
+*Figure 1: Selecting a Productivity Level (Tentative to change)*
 
 # Navigation
 [Return to Homepage](https://github.com/mrallen-cs/cs411w-gold-lab3/wiki) &nbsp; &nbsp; &nbsp; [Return to Table of Contents](adaptive) &nbsp; &nbsp; &nbsp; [[<- Previous Page]](adaptive-gui) &nbsp; &nbsp; &nbsp; [[-> Next Page]](reschedule-tasks)
