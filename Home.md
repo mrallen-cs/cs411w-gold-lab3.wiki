@@ -1,21 +1,43 @@
 **Authors:** Matthew Allen, Aaron Brackett, Maggie Bragg, Jeffrey Bucher, Autumn Carey, Evelyn Faye, Miguel Looney, Lydia Nebuchadnezzar
 
-This Wiki is based on the Github Pages repo for this exact same Lab 3 assignment. Originally this was intended to be a Github Pages submission, but we just found out about the Github Wiki feature.
-
 # Gold Star
+Welcome to the Gold Star User Manual Wiki!
+
+Thank you so much for trying our product early! Gold Star is still a work in progress, so some features may not be fully added just yet.
+
+Just know we are doing our best to get Gold Star up to speed. That way, you can enjoy all of our service's proposed features!
 
 ## Introduction
 Individuals with ADHD diagnoses or ADHD-like traits often struggle with consistent routine development due to various productivity-altering traits. Routines last for short time periods, and are vulnerable to persistent Routine Adaptations leading to frustration and reduced self-efficacy. 
 Gold Star is a web-based habit-building and time management platform to help users affected by ADHD. Gold Star helps organize schedules, break down tasks, and build sustainable routines. Gold Star intends to make daily routine development easier to start, maintain, and complete.
 
 
-## Table of Contents
-1. [References](references)
-2. [Glossary & Definitions](glossary)
-3. [Gold Star Processes](processes)
-4. [Gold Star Interfaces](interfaces)
-5. [Gold Star Tasks](tasks)
-6. [Gold Star Website](https://mbrag003.github.io/CS410-411W-Gold/)
+## Simple Table of Contents
+1. [Gold Star Processes](processes)
+
+This is the Gold Star Processes Table of Contents. You will get to see a basic list of every main system feature we intend to add.
+
+2. [Gold Star Interfaces](interfaces)
+
+This is the Gold Star Interfaces Table of Contents. You will get to see images of how system features look currently. These may be tentative to change!
+
+3. [Gold Star Tasks](tasks)
+
+This is the Gold Star Tasks Interfaces Table of Contents. This is where the Manual's steps reside. 
+
+If you wish to view each step organized by System Feature, please check out one of our Process links under ["Gold Star Processes"](processes)!
+
+4. [Gold Star Website](https://mbrag003.github.io/CS410-411W-Gold/)
+
+This is our official website.
+
+5. [Gold Star Glossary & Definitions](glossary)
+
+This is a glossary filled with official Gold Star terminology.
+
+6. [References](references)
+
+This contains a list of References we have cited in our formal Gold Star reports.
 
 ## Extra Links
 1. [ODU Website](https://www.odu.edu)
