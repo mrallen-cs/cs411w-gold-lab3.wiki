@@ -17,7 +17,7 @@ Gold Star is a web-based habit-building and time management platform to help use
 
 This is the Gold Star List of Processes. You will get to see a basic list of every main system feature we intend to add.
 
-If you to wish to see every main system feature's activities listed, please check out one of our Tasks links within "Gold Star Tasks"!
+If you to wish to see every main system feature's activities listed, please visit our Tasks links within "Gold Star Tasks"!
 
 2. [Gold Star Interfaces](interfaces)
 
@@ -27,7 +27,7 @@ This is the Gold Star List of Interfaces. You will get to see images of how syst
 
 This is the Gold Star Tasks List of Tasks. This is where you learn how to do certain activities in Gold Star.
 
-If you wish to view each activity organized by system feature, please check out one of our Process links within "Gold Star Processes"!
+If you wish to view each activity organized by system feature, please visit our Process links within "Gold Star Processes"!
 
 4. [Gold Star Website](https://mbrag003.github.io/CS410-411W-Gold/)
 
