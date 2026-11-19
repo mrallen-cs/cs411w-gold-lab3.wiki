@@ -27,7 +27,7 @@ We will offer an "Edit Task" feature soon which will help you edit tasks without
 
 ## Calendar View
 ### "Failed to add task", "Failed to delete tasks", "Your task could not be moved", or "Your task could not be saved"
-Don't worry, this is an issue with Gold Star. This means something happened either with the server program (Currently listening to localhost:3000) or the database while changes were being made. 
+Don't worry, this is an issue with Gold Star. This means something happened either with the server program or the database while changes were being made. 
 
 Please perform the following steps:
 
@@ -41,7 +41,7 @@ This usually occurs if you added a task without specifying a date. Please make s
 
 ## Daily Mood Check-In
 ### "Could not reach the server."
-This means Gold Star attempted a connection with the server (Currently localhost:3000), but the connection was dropped. 
+This means Gold Star attempted a connection using the server program, but the connection was dropped. 
 
 Please make sure your Internet connection is stable.
 
