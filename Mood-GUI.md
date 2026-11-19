@@ -10,7 +10,10 @@
 # Explanations
 [Figure 1](#figure-1) demonstrates what our Daily Mood Check-In feature looks like. 
 
+Currently the "View Today's Schedule" button still needs to be fixed.
+
 The idea is to select a Productivity Level from 1 through 5, then check out the Calendar View!
+
 
 # Navigation
 [Return to Homepage](https://github.com/mrallen-cs/cs411w-gold-lab3/wiki) &nbsp; &nbsp; &nbsp; [Return to Table of Contents](daily-mood) &nbsp; &nbsp; &nbsp; [[<- Previous Page]](daily-mood) &nbsp; &nbsp; &nbsp; [[-> Next Page]](select-mood)
