@@ -8,7 +8,7 @@ In a future version, this tutorial will change to better understand our new Mood
 
 # Selecting a Mood
 ### Step 1
-You should see a section that says "Today's Productivity Level". Beneath it is a button that says "Choose One" for you to choose your Productivity Level.
+You should see a section that says "Today's Productivity Level". Beneath it is a button that says "Choose One" for you to select a Productivity Level.
 
 Click the "Choose One" button.
 
@@ -25,6 +25,7 @@ If you are not feeling well or you feel your productivity is low, selecting a lo
 If you are feeling great or highly productive, selecting a higher number is recommended instead.
 
 # Screenshots
+## Figure 1
 <img width="766" height="397" alt="selecting productivity" src="https://github.com/user-attachments/assets/e6f4bbc8-e80a-464e-abce-dd90c8e6d3c6" />
 
 *Figure 1: Selecting Mood*
