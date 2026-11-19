@@ -4,9 +4,23 @@
 This means some kind of invalid data value was submitted when attempting to reschedule an overdue task.
 
 Please verify all values you submitted appear in these formats on your screen:
-- New Start Time in Hours:Minutes:Seconds AM/PM format (Example: 12:34:56 AM)
-- New End Time in Hours:Minutes:Seconds AM/PM format   (Example: 12:34:56 AM)
-- New Date in Month/Day/Year format                    (Example: 11/18/2026)
+- New Start Time
+
+This should be in the Hours:Minutes:Seconds AM/PM format
+
+**Example: 12:34:56 AM**
+
+- New End Time 
+
+This should be in the Hours:Minutes:Seconds AM/PM format 
+
+**Example: 12:34:56 AM**
+
+- New Date
+
+This should be in the Month/Day/Year format
+
+**Example: 11/18/2026**
 
 If the error still persists, please notify Team Gold as soon as possible!
 
@@ -29,7 +43,9 @@ We will offer an "Edit Task" feature soon which will help you edit tasks without
 ### "Failed to add task", "Failed to delete tasks", "Your task could not be moved", or "Your task could not be saved"
 Don't worry, this is an issue with Gold Star. 
 
-This means something happened either with our server program or the database while changes to a task being made. 
+This means something happened either with our server program or the database. 
+
+This usually happens when a new task is being made, or when an existing task is being rescheduled.
 
 Please perform the following steps:
 
@@ -41,15 +57,17 @@ If the error persists after these steps, please notify Team Gold as soon as poss
 ### "Please select a valid date before submitting your new task."
 This usually occurs if you added a task without specifying a date. 
 
-Please make sure that the date you selected is an actual calendar date in Month/Day/Year form (Example: 11/18/2026).
+Please make sure that the date you selected is an actual calendar date in Month/Day/Year form
+
+**Example: 11/18/2026**
 
 ## Daily Mood Check-In
 ### "Could not reach the server."
 This means Gold Star attempted a connection using the server program, but the connection was dropped. 
 
-Please make sure your Internet connection is stable.
+Please ensure your Internet connection is stable.
 
-If the error still persists after a successful stable connection, please notify Team Gold as soon as possible.
+If the error still persists, please notify Team Gold as soon as possible!
 
 ## Daily Mood Check-In and Productivity Level (Tentative to change)
 ### "Please select your productivity level for today before proceeding."
