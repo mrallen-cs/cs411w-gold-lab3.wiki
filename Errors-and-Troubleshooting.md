@@ -27,7 +27,9 @@ We will offer an "Edit Task" feature soon which will help you edit tasks without
 
 ## Calendar View
 ### "Failed to add task", "Failed to delete tasks", "Your task could not be moved", or "Your task could not be saved"
-Don't worry, this is an issue with Gold Star. This means something happened either with the server program or the database while changes were being made. 
+Don't worry, this is an issue with Gold Star. 
+
+This means something happened either with our server program or the database while changes to a task being made. 
 
 Please perform the following steps:
 
@@ -37,7 +39,9 @@ Please perform the following steps:
 If the error persists after these steps, please notify Team Gold as soon as possible!
 
 ### "Please select a valid date before submitting your new task."
-This usually occurs if you added a task without specifying a date. Please make sure that the date you selected is an actual calendar date in Month/Day/Year form (e.g., 11/18/2026).
+This usually occurs if you added a task without specifying a date. 
+
+Please make sure that the date you selected is an actual calendar date in Month/Day/Year form (Example: 11/18/2026).
 
 ## Daily Mood Check-In
 ### "Could not reach the server."
