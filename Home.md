@@ -15,15 +15,17 @@ Gold Star is a web-based habit-building and time management platform to help use
 ## Simple Table of Contents
 1. [Gold Star Processes](processes)
 
-This is the Gold Star Processes Table of Contents. You will get to see a basic list of every main system feature we intend to add.
+This is the Gold Star List of Processes. You will get to see a basic list of every main system feature we intend to add.
+
+If you to wish to see every main system feature's activities listed, please check out one of our Tasks links within "Gold Star Tasks"!
 
 2. [Gold Star Interfaces](interfaces)
 
-This is the Gold Star Interfaces Table of Contents. You will get to see images of how system features look currently. These may be tentative to change!
+This is the Gold Star List of Interfaces. You will get to see images of how system features look currently. These may be tentative to change!
 
 3. [Gold Star Tasks](tasks)
 
-This is the Gold Star Tasks Interfaces Table of Contents. This is where you learn how to do certain activities in Gold Star.
+This is the Gold Star Tasks List of Tasks. This is where you learn how to do certain activities in Gold Star.
 
 If you wish to view each activity organized by system feature, please check out one of our Process links within "Gold Star Processes"!
 
