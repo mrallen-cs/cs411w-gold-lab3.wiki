@@ -39,6 +39,12 @@ This is a glossary filled with official Gold Star definitions.
 
 This contains a list of References we have cited in our formal Gold Star reports.
 
+7. [Error Messages](error-messages)
+
+This is a comprehensive list of errors you may see when using Gold Star. 
+
+Some Error Messages can be handled on your side, while other Error Messages may be an issue with the server program or database.
+
 ## Extra Links
 1. [ODU Website](https://www.odu.edu)
 2. [ODU Computer Science Department Website](https://www.odu.edu)
