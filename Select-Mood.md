@@ -17,15 +17,17 @@ After clicking the "Choose One" button, you should see multiple options: numbers
 
 Currently, the Mood and Productivity Level are one unified metric. In a future version, we hope to keep them separate for more fine-grained scheduling decisions!
 
+### Info
 Remember that 1 is meant to be your lowest mood and Productivity Level, while 5 is intended to be the highest Productivity Level.
 
 If you are not feeling well or you feel your productivity is low, selecting a lower number is recommended.
 
-If you are feeling highly productive, selecting a higher number is recommended instead.
+If you are feeling great or highly productive, selecting a higher number is recommended instead.
 
 # Screenshots
 <img width="766" height="397" alt="selecting productivity" src="https://github.com/user-attachments/assets/e6f4bbc8-e80a-464e-abce-dd90c8e6d3c6" />
 
+*Figure 1: Selecting Mood*
 
 # Navigation
 [Return to Homepage](https://github.com/mrallen-cs/cs411w-gold-lab3/wiki) &nbsp; &nbsp; &nbsp; [Return to Table of Contents](daily-mood) &nbsp; &nbsp; &nbsp; [[<- Previous Page]](mood-gui) &nbsp; &nbsp; &nbsp; [[-> Next Page]](edit-mood)
