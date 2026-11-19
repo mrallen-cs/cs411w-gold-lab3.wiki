@@ -25,7 +25,7 @@ This is the Gold Star List of Interfaces. You will get to see images of how syst
 
 3. [Gold Star Tasks](tasks)
 
-This is the Gold Star Tasks List of Tasks. This is where you learn how to do certain activities in Gold Star.
+This is the Gold Star List of Tasks. This is where you learn how to do certain activities in Gold Star.
 
 If you wish to view each activity organized by system feature, please visit our Process links within "Gold Star Processes"!
 
