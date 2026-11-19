@@ -23,7 +23,8 @@ In Figure 3, you can go forward into a future month using the button on the top 
 
 If you keep going after December using the top right button, or before December with the top left button, you can even see calendars for other years!
 
-**Note:** All buttons circled in orange will **not** appear circled in the real program. This is just to convey our directions better.
+# Disclaimer
+All buttons circled in orange will not appear circled in the real program. This is just to convey our directions better.
 
 # Navigation
 [Return to Homepage](https://github.com/mrallen-cs/cs411w-gold-lab3/wiki) &nbsp; &nbsp; &nbsp; [Return to Table of Contents](calendar-view) &nbsp; &nbsp; &nbsp; [[<- Previous Page]](calendar-view) &nbsp; &nbsp; &nbsp; [[-> Next Page]](daily-view)
