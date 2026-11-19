@@ -15,17 +15,19 @@ You should see a new section appear on your screen: "Tasks for November 18th, 20
 
 Calendar View will always display "Tasks for", followed by the date you selected. 
 
-You can also change the currently displayed date by clicking on another date as shown in [Figure 1](#screenshots). 
+You can also change the currently displayed date by clicking on another date as shown in [Figure 1](#figure-1). 
 
 We used November 25th, 2026 as our next example. As you can see, the "Tasks" section will display "Tasks for November 25th, 2026".
 
 # Disclaimer
-You may notice the "New Task Configuration" section in [Figure 1](#screenshots)
+You may notice the "New Task Configuration" section in [Figure 1](#figure-1)
 
 Don't worry, we'll learn more about how to add new tasks in our next process: [Task Management!](#task-management)
 
 
 # Screenshots
+
+## Figure 1
 <img width="766" height="397" alt="selecting date" src="https://github.com/user-attachments/assets/93951b20-9e4a-48cc-a985-36558ad6ef5c" />
 
 *Figure 1: Selecting Example Dates*
